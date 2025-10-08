@@ -49,7 +49,7 @@ This project is based on the Figma design by Pragadesh, available in the communi
 1. Clone the repository:
 
     ```sh
-    git clone https://github.com/<your-username>/empower-bonds.git
+    git clone https://github.com/david-jerry/empower-bond-free-template.git
     cd empower-bonds
     ```
 
@@ -70,7 +70,15 @@ This project is based on the Figma design by Pragadesh, available in the communi
 
     - Edit `.env.local` with your credentials and API keys (see `.env.example` for details).
 
-4. Start the development server:
+4. Migrate Drizzle DB
+
+    ```sh
+    npm run push
+    # or
+    pnpm push
+    ```
+
+5. Start the development server:
 
     ```sh
     npm run dev
@@ -181,4 +189,4 @@ Empower Bonds is free to use under the Apache 2.0 License. See the [LICENSE](LIC
 
 ## Support
 
-For issues or questions, open an issue on [GitHub](https://github.com/<your-username>/empower-bonds/issues) or contact the maintainer at [jeremiahedavid@gmail.com](mailto:jeremiahedavid@gmail.com).
+For issues or questions, open an issue on [GitHub](https://github.com/david-jerry/empower-bond-free-template/issues) or contact the maintainer at [jeremiahedavid@gmail.com](mailto:jeremiahedavid@gmail.com).
