@@ -24,13 +24,13 @@ const contactInfo = [
 		icon: <IoMail className="w-4 h-4 text-green-80" />,
 	},
 	{
-		href: "tel://+12392485739",
-		label: "+1 (239) 248-5739",
+		href: `tel://${config.TEL.replace("(", "").replace(")", "").replace("+", "").replace("-", "").replace(" ", "").replace(" ", "")}`,
+		label: config.TEL,
 		icon: <RiPhoneFill className="w-4 h-4 text-green-80" />,
 	},
 	{
 		href: config.MAP,
-		label: "Somewhere in Nebraska",
+		label: config.ADDRESS,
 		icon: <RiMapPin2Fill className="w-4 h-4 text-green-80" />,
 	},
 ]
@@ -152,7 +152,7 @@ const FooterBottom = () => (
 		<div className="flex w-fit">
 			&copy;{" "}
 			<span className="text-green-80">
-				{new Date().getFullYear()} EmpowerBonds
+				{new Date().getFullYear()} {config.TITLE}
 			</span>
 			. All rights reserved.
 		</div>

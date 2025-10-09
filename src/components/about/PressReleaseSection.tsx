@@ -53,7 +53,7 @@ export default function PressReleaseSection() {
 		>
 			<SectionIntro
 				title={<>Press Releases</>}
-				description="Stay updated with the latest happenings and exciting developments at ${config.TITLE} through our press releases."
+				description={`Stay updated with the latest happenings and exciting developments at ${config.TITLE} through our press releases.`}
 			/>
 
 			<PressCard ref={ref} isInView={isInView} />

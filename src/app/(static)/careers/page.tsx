@@ -15,7 +15,7 @@ export default function CareersPage() {
 					<h1 className="text-white font-semibold text-2xl lg:text-4xl">
 						Welcome to{" "}
 						<span className="text-green-80">
-							${config.TITLE}
+							{config.TITLE}
 						</span>{" "}
 						Careers
 					</h1>

@@ -5,19 +5,20 @@ import { motion, useInView } from "framer-motion"
 import SectionIntro from "../commons/SectionIntro"
 import Image from "next/image"
 import { AnimateInViewLeftOrRightVariants } from "@/lib/variants"
+import config from "@/config"
 
 const vmInfos = [
 	{
 		title: "Mission",
 		image: "/images/about/mission.svg",
 		description:
-			`At 4{config.TITLE}, our mission is to empower our customers to achieve financial success. We are dedicated to delivering innovative banking solutions that cater to their unique needs. Through personalized services, expert guidance, and cutting-edge technology, we aim to build strong, lasting relationships with our customers. Our mission is to be their trusted partner, helping them navigate their financial journey and realize their dreams.`,
+			`At ${config.TITLE}, our mission is to empower our customers to achieve financial success. We are dedicated to delivering innovative banking solutions that cater to their unique needs. Through personalized services, expert guidance, and cutting-edge technology, we aim to build strong, lasting relationships with our customers. Our mission is to be their trusted partner, helping them navigate their financial journey and realize their dreams.`,
 	},
 	{
 		title: "Vision",
 		image: "/images/about/vision.svg",
 		description:
-			`Our vision at 4{config.TITLE}, is to redefine banking by creating a seamless and personalized experience for our customers. We envision a future where banking is accessible, transparent, and tailored to individual preferences. Through continuous innovation and collaboration, we strive to be at the forefront of the industry, setting new standards for customer-centric banking. Our vision is to be the preferred financial institution, known for our unwavering commitment to excellence, trust, and customer satisfaction.`,
+			`Our vision at ${config.TITLE}, is to redefine banking by creating a seamless and personalized experience for our customers. We envision a future where banking is accessible, transparent, and tailored to individual preferences. Through continuous innovation and collaboration, we strive to be at the forefront of the industry, setting new standards for customer-centric banking. Our vision is to be the preferred financial institution, known for our unwavering commitment to excellence, trust, and customer satisfaction.`,
 	},
 ]
 export default function MissionVisionSection() {

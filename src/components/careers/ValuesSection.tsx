@@ -3,6 +3,7 @@ import React, { useRef } from "react"
 import { motion, useInView } from "framer-motion"
 import SectionIntro from "../commons/SectionIntro"
 import { AnimateInFromBottomVariants } from "@/lib/variants"
+import config from "@/config"
 
 // Define value data structure
 interface Value {
@@ -56,7 +57,7 @@ export default function ValuesSection() {
 						<span className="text-white">Our</span> Values
 					</>
 				}
-				description={`At 4{config.TITLE}, our values form the foundation of our organization and guide our actions. We believe in upholding the highest standards of integrity, delivering exceptional service, and embracing innovation. These values define our culture and shape the way we work together to achieve our goals.`}
+				description={`At ${config.TITLE}, our values form the foundation of our organization and guide our actions. We believe in upholding the highest standards of integrity, delivering exceptional service, and embracing innovation. These values define our culture and shape the way we work together to achieve our goals.`}
 			/>
 
 			<ValueCard isInView={isInView} />

@@ -10,7 +10,7 @@ interface LogoProps {
 }
 
 /**
- * Logo component displays the EmpowerBonds logo with responsive image sizes
+ * Logo component displays the Compoany logo with responsive image sizes
  * and hover effects on the text.
  */
 const Logo: React.FC<LogoProps> = ({ className = "" }) => {
@@ -23,7 +23,7 @@ const Logo: React.FC<LogoProps> = ({ className = "" }) => {
 			{/* Desktop logo image */}
 			<Image
 				src="/images/logo/shape-30.svg"
-				alt={`${config.TITLE} Logo`}
+				alt={`Logo`}
 				className="hidden lg:block w-10 h-10"
 				width={40}
 				height={40}
@@ -31,7 +31,7 @@ const Logo: React.FC<LogoProps> = ({ className = "" }) => {
 			{/* Mobile logo image */}
 			<Image
 				src="/images/logo/shape-30.svg"
-				alt="EmpowerBonds Logo"
+				alt={`Logo`}
 				className="lg:hidden w-8 h-8"
 				width={40}
 				height={40}

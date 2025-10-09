@@ -8,7 +8,7 @@ import { useIsMobile } from "@/hooks/use-mobile"
 import { Separator } from "../ui/separator"
 import { AnimateInViewLeftOrRightVariants } from "@/lib/variants"
 import SectionIntro from "../commons/SectionIntro"
-
+import config from "@/config";
 // Types
 interface UseCase {
 	icon: string // Path to icon asset
@@ -83,7 +83,7 @@ const sections: Sections[] = [
 	{
 		title: "For Individuals",
 		description:
-			"EmpowerBonds offers a range of financial products tailored to meet the unique needs of individuals. Whether you're looking to manage your personal finances, save for the future, or invest in your dreams, we have the right solutions for you.",
+			`${config.TITLE} offers a range of financial products tailored to meet the unique needs of individuals. Whether you're looking to manage your personal finances, save for the future, or invest in your dreams, we have the right solutions for you.`,
 		ratings: [
 			{ score: 78, caption: "Customer Satisfaction" },
 			{ score: 47, caption: "Ease of Use" },
@@ -247,7 +247,7 @@ const UseCasesSection: React.FC = () => {
 		<section className="container mx-auto py-12 font-lex flex flex-col gap-12 overflow-hidden">
 			<SectionIntro
 				title="Use Cases"
-				description="At EmpowerBonds, we cater to the diverse needs of individuals and businesses alike, offering a wide range of financial solutions."
+				description={`At ${config.TITLE}, we cater to the diverse needs of individuals and businesses alike, offering a wide range of financial solutions.`}
 			/>
 			<div className="flex flex-col gap-12 text-center lg:text-left">
 				<div className="grid grid-cols-1 lg:grid-cols-2 gap-8">

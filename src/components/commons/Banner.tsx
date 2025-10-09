@@ -12,7 +12,7 @@ interface BannerProps {
 }
 
 /**
- * Banner component promotes {config.TITLE} with a call-to-action to open an account.
+ * Banner component promotes company with a call-to-action to open an account.
  * Features a background image, heading, description, and a button.
  */
 const Banner: React.FC<BannerProps> = ({ className = "" }) => {
