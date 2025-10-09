@@ -1,7 +1,6 @@
 import config from "@/config"
 import {
 	Body,
-	Button,
 	Container,
 	Head,
 	Heading,
@@ -10,7 +9,6 @@ import {
 	Preview,
 	Text,
 	Tailwind,
-	Section,
 } from "@react-email/components"
 
 interface BetterAuthOTPProps {
