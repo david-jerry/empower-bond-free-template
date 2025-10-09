@@ -1,6 +1,7 @@
 import FrequentlyAskedQuestions from "@/components/commons/FrequentlyAskedQuestions"
 import Hero from "@/components/commons/NonHomeHeroSection"
 import HowWeProtectYouSection from "@/components/security/HowWeProtectYouSection"
+import config from "@/config"
 import React from "react"
 
 export default function SecurityPage() {
@@ -13,9 +14,9 @@ export default function SecurityPage() {
 						<span className="text-green-80">Top Priority!</span>
 					</h1>
 				}
-				content="
-        At Empower Bonds, we understand the importance of keeping your financial information secure. We employ robust security measures and advanced technologies to protect your personal and financial data. Rest assured that when you bank with us, your security is our utmost priority.
-        "
+				content={`
+					At ${config.TITLE}, we understand the importance of keeping your financial information secure. We employ robust security measures and advanced technologies to protect your personal and financial data. Rest assured that when you bank with us, your security is our utmost priority.
+					`}
 				image="/images/security/hero.svg"
 			/>
 			<HowWeProtectYouSection />

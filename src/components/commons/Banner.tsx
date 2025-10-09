@@ -4,6 +4,7 @@ import Image from "next/image"
 import BackgroundImageLeftTop from "./BackgroundImageLeftTop"
 import { motion, useInView } from "framer-motion"
 import { zoomVariants } from "@/lib/variants"
+import config from "@/config"
 
 // Banner component props
 interface BannerProps {
@@ -11,7 +12,7 @@ interface BannerProps {
 }
 
 /**
- * Banner component promotes Empower Bonds with a call-to-action to open an account.
+ * Banner component promotes {config.TITLE} with a call-to-action to open an account.
  * Features a background image, heading, description, and a button.
  */
 const Banner: React.FC<BannerProps> = ({ className = "" }) => {
@@ -47,7 +48,7 @@ const Banner: React.FC<BannerProps> = ({ className = "" }) => {
 			<div className="relative z-30 flex flex-col space-y-3 items-center md:items-start sm:max-w-4xl">
 				<h2 className="text-3xl font-semibold text-white text-center md:text-left">
 					Start your financial journey today with{" "}
-					<span className="text-green-80">Empower Bonds</span>
+					<span className="text-green-80">{config.TITLE}</span>
 				</h2>
 				<p className="text-gray-20 text-center md:text-left">
 					Your key to unlocking a future of possibilities. Our bonds

@@ -6,15 +6,16 @@ import { motion, useInView } from "framer-motion"
 import SectionIntro from "./SectionIntro"
 import { Marquee } from "@/components/ui/marquee"
 import { Separator } from "../ui/separator"
+import config from "@/config"
 
-const contactEmail = "support@empowerbonds.com"
+const contactEmail = config.SUPPORT
 
 const faqs = [
 	{
-		title: "How do I open an account with EmpowerBonds?",
+		title: `How do I open an account with ${config.TITLE}?`,
 		description: (
 			<span>
-				Opening an account with EmpowerBonds is easy. Simply visit our
+				Opening an account with ${config.TITLE} is easy. Simply visit our
 				website and click on the 'Open an Account' button. Follow the
 				prompts, provide the required information, and complete the
 				application process. If you have any questions or need
@@ -53,7 +54,7 @@ const faqs = [
 		title: "Are my transactions and personal information secure?",
 		description: (
 			<span>
-				At EmpowerBonds, we prioritize the security of your transactions
+				At ${config.TITLE}, we prioritize the security of your transactions
 				and personal information. We employ{" "}
 				<b>industry-leading encryption</b> and{" "}
 				<b>multi-factor authentication (MFA)</b> to ensure that your
@@ -94,7 +95,7 @@ const faqs = [
 		title: "How long does it take for an online transfer to clear?",
 		description: (
 			<span>
-				Transfers between EmpowerBonds accounts are usually{" "}
+				Transfers between ${config.TITLE} accounts are usually{" "}
 				<b>instantaneous</b>. Transfers to external banks (ACH
 				transfers) typically take <b>1 to 3 business days</b>. Wire
 				transfers are generally faster, often clearing within the same
@@ -118,10 +119,10 @@ const faqs = [
 		),
 	},
 	{
-		title: "Can I use my EmpowerBonds debit card internationally?",
+		title: `Can I use my ${config.TITLE} debit card internationally?`,
 		description: (
 			<span>
-				Yes, EmpowerBonds debit cards are accepted worldwide wherever
+				Yes, ${config.TITLE} debit cards are accepted worldwide wherever
 				[Visa/Mastercard] is accepted. We recommend notifying us of your
 				travel dates and destinations through your online account's{" "}
 				<b>'Travel Notice'</b> section to ensure uninterrupted service
@@ -184,7 +185,7 @@ const faqs = [
 		description: (
 			<span>
 				Yes, our mobile app allows for convenient mobile check deposit.
-				Simply log into the <b>EmpowerBonds mobile app</b>, select
+				Simply log into the <b>${config.TITLE} mobile app</b>, select
 				'Deposit Check,' and follow the prompts to take photos of the
 				front and back of your endorsed check. Funds are typically
 				available within 1-2 business days.

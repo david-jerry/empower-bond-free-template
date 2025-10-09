@@ -2,6 +2,7 @@
 import React from "react"
 import Image from "next/image"
 import { useRouter } from "next/navigation"
+import config from "@/config"
 
 // Logo component props
 interface LogoProps {
@@ -22,7 +23,7 @@ const Logo: React.FC<LogoProps> = ({ className = "" }) => {
 			{/* Desktop logo image */}
 			<Image
 				src="/images/logo/shape-30.svg"
-				alt="EmpowerBonds Logo"
+				alt={`${config.TITLE} Logo`}
 				className="hidden lg:block w-10 h-10"
 				width={40}
 				height={40}
@@ -37,7 +38,7 @@ const Logo: React.FC<LogoProps> = ({ className = "" }) => {
 			/>
 			{/* Logo text with hover effect */}
 			<span className="text-white group-hover:text-green-80 duration-300 ease-in-out lg:text-lg font-semibold font-lex text-base">
-				EmpowerBonds
+				{config.TITLE}
 			</span>
 		</div>
 	)

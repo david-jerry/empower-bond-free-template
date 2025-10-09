@@ -4,6 +4,7 @@ import React from "react"
 import { motion } from "framer-motion"
 import SectionIntro from "../commons/SectionIntro"
 import Image from "next/image"
+import config from "@/config"
 
 const protections = [
 	{
@@ -44,7 +45,7 @@ export default function HowWeProtectYouSection() {
 						<span className="text-white">How We</span> Protect You
 					</>
 				}
-				description="At Empower Bonds, we prioritize the security and confidentiality of your financial information. Our state-of-the-art encryption technology and stringent data protection measures ensure your assets and transactions are safeguarded at all times"
+				description={`At ${config.TITLE}, we prioritize the security and confidentiality of your financial information. Our state-of-the-art encryption technology and stringent data protection measures ensure your assets and transactions are safeguarded at all times`}
 			/>
 
 			<div className="rounded-xl relative md:p-12 md:min-h-[40vh] md:bg-gradient-to-r from-green-80/5 via-20% to-gray-80 w-full">

@@ -9,9 +9,13 @@ import config from "@/config";
 import { resend } from "./email/resend";
 import { reactResetPasswordEmail } from "./email/resetPassword";
 import { VerifyEmail } from "./email/verifyEmail";
+import { twoFactor } from "better-auth/plugins/two-factor";
+import { deviceAuthorization, lastLoginMethod, openAPI } from "better-auth/plugins";
+import { OTPEmail } from "./email/otpEmail";
 
 export const auth = betterAuth({
     appName: config.TITLE,
+    baseURL: config.BASE_URL,
     database: drizzleAdapter(DB, {
         provider: "pg",
         schema: schemas
@@ -19,7 +23,28 @@ export const auth = betterAuth({
     plugins: [
         passkey(),
         multiSession(),
+        openAPI(),
         nextCookies(),
+        twoFactor({
+            otpOptions: {
+                async sendOTP({ user, otp }) {
+                    await resend.emails.send({
+                        from: config.FROM_EMAIL,
+                        to: user.email,
+                        subject: "Your OTP",
+                        react: OTPEmail({
+                            username: user.name || user.id,
+                            otp
+                        }),
+                    });
+                },
+            },
+        }),
+        deviceAuthorization({
+            expiresIn: "3min",
+            interval: "5s",
+        }),
+        lastLoginMethod(),
     ],
     user: {
         additionalFields: {
@@ -56,12 +81,12 @@ export const auth = betterAuth({
 
             if (error) {
                 // if (config.NODE_ENV !== "production")
-                console.error(error.name || "Email Error", { 
-                    description: { 
-                        message: error.message || "There was an error sending the email to you.", 
+                console.error(error.name || "Email Error", {
+                    description: {
+                        message: error.message || "There was an error sending the email to you.",
                         params: config.FROM_EMAIL,
                         key: config.RESEND_API_KEY
-                    } 
+                    }
                 });
             }
 

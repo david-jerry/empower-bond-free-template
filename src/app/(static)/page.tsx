@@ -13,7 +13,7 @@ export default function Home() {
 			<Image
 				src="/images/abstract/top-left-dots.svg"
 				className="absolute top-0 left-0 w-auto h-64 md:w-auto md:h-96 "
-				alt="empower bonds Logo"
+				alt="HOME"
 				width={40}
 				height={40}
 			/>

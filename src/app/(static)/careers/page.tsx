@@ -4,6 +4,7 @@ import ValuesSection from "@/components/careers/ValuesSection"
 import Banner from "@/components/commons/Banner"
 import FrequentlyAskedQuestions from "@/components/commons/FrequentlyAskedQuestions"
 import Hero from "@/components/commons/NonHomeHeroSection"
+import config from "@/config"
 import React from "react"
 
 export default function CareersPage() {
@@ -14,7 +15,7 @@ export default function CareersPage() {
 					<h1 className="text-white font-semibold text-2xl lg:text-4xl">
 						Welcome to{" "}
 						<span className="text-green-80">
-							Empower Bonds
+							${config.TITLE}
 						</span>{" "}
 						Careers
 					</h1>

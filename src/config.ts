@@ -18,6 +18,11 @@ const config = {
     CLOUDINARY_NAME: process.env.NEXT_PUBLIC_CLOUDINARY_NAME || "",
     CLOUDINARY_API: process.env.NEXT_PUBLIC_CLOUDINARY_API || "",
     CLOUDINARY_SECRET: process.env.NEXT_PUBLIC_CLOUDINARY_SECRET || "",
+    SUPPORT: "info@empowerbonds.com",
+    LINKEDIN: "https://linkedin.com/in/empowerbonds",
+    FACEBOOK: "https://facebook.com/empowerbonds",
+    TWITTERX: "https://x.com/empowerbonds",
+    MAP: "https://www.google.com/maps/place/Hewlett+Packard+Enterprise/@37.4191639,-121.9788323,17z/data=!3m1!4b1!4m6!3m5!1s0x808fc97684d9a35b:0xae8fc47085aeb8d!8m2!3d37.4191639!4d-121.9788323!16s%2Fg%2F11h6l7ryhg?entry=ttu&g_ep=EgoyMDI1MTAwNi4wIKXMDSoASAFQAw%3D%3D"
 };
 
 export default config;

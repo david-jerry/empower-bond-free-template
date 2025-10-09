@@ -56,7 +56,7 @@ export default function ValuesSection() {
 						<span className="text-white">Our</span> Values
 					</>
 				}
-				description="At Empower Bonds, our values form the foundation of our organization and guide our actions. We believe in upholding the highest standards of integrity, delivering exceptional service, and embracing innovation. These values define our culture and shape the way we work together to achieve our goals."
+				description={`At 4{config.TITLE}, our values form the foundation of our organization and guide our actions. We believe in upholding the highest standards of integrity, delivering exceptional service, and embracing innovation. These values define our culture and shape the way we work together to achieve our goals.`}
 			/>
 
 			<ValueCard isInView={isInView} />

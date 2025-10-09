@@ -17,6 +17,7 @@ export const user = pgTable("user", {
     emailVerified: boolean('email_verified').$defaultFn(() => false).notNull(),
     image: text('image'),
     blocked: boolean("blocked").default(false),
+    twoFactorEnabled: boolean("twoFactorEnabled").default(false),
     admin: boolean("admin").default(false),
     hashedTransactionPin: text('hashed_transaction_pin'),
     createdAt: timestamp('created_at').$defaultFn(() => /* @__PURE__ */ new Date()).notNull(),

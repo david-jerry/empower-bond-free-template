@@ -1,15 +1,22 @@
 import config from "@/config"
 import { createAuthClient } from "better-auth/react"
-import { inferAdditionalFields, multiSessionClient, passkeyClient } from "better-auth/client/plugins"
+import { deviceAuthorizationClient, inferAdditionalFields, lastLoginMethodClient, multiSessionClient, passkeyClient, twoFactorClient } from "better-auth/client/plugins"
 import { toast } from "sonner";
 import { auth } from "./auth";
 
 export const authClient = createAuthClient({
     baseURL: config.BASE_URL,
     plugins: [
+        twoFactorClient({
+            onTwoFactorRedirect() {
+                window.location.href = "/two-factor";
+            },
+        }),
         passkeyClient(),
         multiSessionClient(),
-        inferAdditionalFields<typeof auth>()
+        deviceAuthorizationClient(),
+        lastLoginMethodClient(),
+        inferAdditionalFields<typeof auth>(),
     ],
     fetchOptions: {
         onError(e) {

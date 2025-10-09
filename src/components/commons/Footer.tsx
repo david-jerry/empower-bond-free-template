@@ -6,6 +6,7 @@ import { BsFacebook, BsLinkedin, BsTwitterX } from "react-icons/bs"
 import { RiMapPin2Fill, RiPhoneFill } from "react-icons/ri"
 import { IoMail } from "react-icons/io5"
 import Logo from "./Logo"
+import config from "@/config"
 
 // Navigation links configuration
 const navLinks = [
@@ -18,8 +19,8 @@ const navLinks = [
 // Contact information configuration
 const contactInfo = [
 	{
-		href: "mailto:info@empowerbonds.com",
-		label: "info@empowerbonds.com",
+		href: `mailto:${config.SUPPORT}`,
+		label: config.SUPPORT,
 		icon: <IoMail className="w-4 h-4 text-green-80" />,
 	},
 	{
@@ -28,7 +29,7 @@ const contactInfo = [
 		icon: <RiPhoneFill className="w-4 h-4 text-green-80" />,
 	},
 	{
-		href: "https://www.linkedin.com/company/empowerbonds",
+		href: config.MAP,
 		label: "Somewhere in Nebraska",
 		icon: <RiMapPin2Fill className="w-4 h-4 text-green-80" />,
 	},
@@ -37,19 +38,19 @@ const contactInfo = [
 // Social media links configuration
 const socialLinks = [
 	{
-		href: "https://www.facebook.com/empowerbonds",
+		href: config.FACEBOOK,
 		icon: (
 			<BsFacebook className="w-4 h-4 group-hover:text-green-80 text-gray-90 duration-300 ease-in-out transition-colors" />
 		),
 	},
 	{
-		href: "https://www.x.com/empowerbonds",
+		href: config.TWITTERX,
 		icon: (
 			<BsTwitterX className="w-4 h-4 group-hover:text-green-80 text-gray-90 duration-300 ease-in-out transition-colors" />
 		),
 	},
 	{
-		href: "https://www.linkedin.com/in/empowerbonds",
+		href: config.LINKEDIN,
 		icon: (
 			<BsLinkedin className="w-4 h-4 group-hover:text-green-80 text-gray-90 duration-300 ease-in-out transition-colors" />
 		),

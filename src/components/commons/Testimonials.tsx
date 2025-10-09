@@ -12,6 +12,7 @@ import {
 } from "@/components/eldoraui/carousel"
 import { AnimateInFromBottomVariants } from "@/lib/variants"
 import SectionIntro from "../commons/SectionIntro"
+import config from "@/config"
 
 // Define product data structure
 interface Testimonial {
@@ -24,55 +25,45 @@ const testimonials: Record<string, Testimonial[]> = {
 	individual: [
 		{
 			name: "John Doe",
-			description:
-				"Empower Bonds has transformed my financial journey. Their checking account makes managing my money effortless with seamless online banking and free ATM access. I feel confident and in control of my finances!",
+			description: `${config.TITLE} has transformed my financial journey. Their checking account makes managing my money effortless with seamless online banking and free ATM access. I feel confident and in control of my finances!`,
 		},
 		{
 			name: "Emma Rodriguez",
-			description:
-				"The savings account from Empower Bonds offers fantastic interest rates. It’s helped me save for my dream home while their mobile app keeps me updated on my progress. Highly recommend their personalized service!",
+			description: `The savings account from ${config.TITLE} offers fantastic interest rates. It’s helped me save for my dream home while their mobile app keeps me updated on my progress. Highly recommend their personalized service!`,
 		},
 		{
 			name: "Michael Chen",
-			description:
-				"Securing a mortgage with Empower Bonds was a breeze. Their loan officers guided me through every step, and the flexible terms made my homeownership dream a reality. Truly exceptional support!",
+			description: `Securing a mortgage with ${config.TITLE} was a breeze. Their loan officers guided me through every step, and the flexible terms made my homeownership dream a reality. Truly exceptional support!`,
 		},
 		{
 			name: "Sarah Johnson",
-			description:
-				"I love the convenience of Empower Bonds’ online banking platform. Transferring funds and paying bills is so easy, and their secure transactions give me peace of mind. A game-changer for my daily finances!",
+			description: `I love the convenience of ${config.TITLE}’ online banking platform. Transferring funds and paying bills is so easy, and their secure transactions give me peace of mind. A game-changer for my daily finances!`,
 		},
 		{
 			name: "David Kim",
-			description:
-				"Empower Bonds helped me plan for retirement with their tailored financial advice. Their investment options are diverse and easy to understand, making it simple to grow my wealth confidently.",
+			description: `${config.TITLE} helped me plan for retirement with their tailored financial advice. Their investment options are diverse and easy to understand, making it simple to grow my wealth confidently.`,
 		},
 	],
 	business: [
 		{
 			name: "Stella Zeal",
-			description:
-				"Empower Bonds’ business checking account streamlined our operations. The high transaction capacity and secure platform allow us to focus on growth while managing finances effortlessly.",
+			description: `${config.TITLE}’ business checking account streamlined our operations. The high transaction capacity and secure platform allow us to focus on growth while managing finances effortlessly.`,
 		},
 		{
 			name: "BrightFuture Tech",
-			description:
-				"The commercial loan from Empower Bonds gave us the capital to expand our startup. Their competitive rates and flexible terms were exactly what we needed to scale our business.",
+			description: `The commercial loan from ${config.TITLE} gave us the capital to expand our startup. Their competitive rates and flexible terms were exactly what we needed to scale our business.`,
 		},
 		{
 			name: "GreenLeaf Retail",
-			description:
-				"Empower Bonds’ merchant services have been a lifesaver. Their seamless credit card processing and POS solutions have made transactions smooth and boosted our customer satisfaction.",
+			description: `${config.TITLE}’ merchant services have been a lifesaver. Their seamless credit card processing and POS solutions have made transactions smooth and boosted our customer satisfaction.`,
 		},
 		{
 			name: "Horizon Consulting",
-			description:
-				"Working with Empower Bonds has been phenomenal. Their 24/7 customer support and personalized assistance helped us navigate complex financial decisions with ease and confidence.",
+			description: `Working with ${config.TITLE} has been phenomenal. Their 24/7 customer support and personalized assistance helped us navigate complex financial decisions with ease and confidence.`,
 		},
 		{
 			name: "Unity Logistics",
-			description:
-				"Empower Bonds’ financial tools have optimized our cash flow management. Their budgeting and planning services are top-notch, helping us achieve our business goals efficiently.",
+			description: `${config.TITLE}’ financial tools have optimized our cash flow management. Their budgeting and planning services are top-notch, helping us achieve our business goals efficiently.`,
 		},
 	],
 }
@@ -130,7 +121,7 @@ const Introduction: React.FC = () => (
 					<span className="text-white">Our</span> Testimonials
 				</>
 			}
-			description="Discover how Empower Bonds has transformed lives with innovative digital solutions and personalised customer service. See why our clients trust us for a secure and prosperous financial journey."
+			description={`Discover how ${config.TITLE} has transformed lives with innovative digital solutions and personalised customer service. See why our clients trust us for a secure and prosperous financial journey.`}
 		/>
 	</div>
 )

@@ -4,6 +4,7 @@ import Image from "next/image"
 import CurrencyExchangeForm from "../commons/CurrencyExchangeForm"
 import { motion } from "framer-motion"
 import { RandomElementVariants } from "@/lib/variants"
+import config from "@/config"
 
 const HeroSection = () => {
 	return (
@@ -55,7 +56,7 @@ const IntroText = () => (
 		className="flex flex-col space-y-6"
 	>
 		<h1 className="text-3xl lg:text-5xl font-medium text-white">
-			Welcome to Empower Bonds
+			Welcome to {config.TITLE}
 			<br />
 			Empowering Your{" "}
 			<span className="text-green-80 font-semibold">
@@ -63,7 +64,7 @@ const IntroText = () => (
 			</span>
 		</h1>
 		<p className="text-gray-30 leading-relaxed font-medium max-w-lg">
-			At Empower Bonds, our mission is to provide comprehensive banking
+			At {config.TITLE}, our mission is to provide comprehensive banking
 			solutions that empower individuals and businesses to achieve their
 			financial goals. We are committed to delivering personalized and
 			innovative services that prioritize our customers&lsquo; needs.

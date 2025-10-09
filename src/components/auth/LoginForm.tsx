@@ -22,17 +22,20 @@ import { useForm } from "react-hook-form"
 import { useZustand } from "@/hooks/useZustand"
 import { FaEye, FaEyeSlash } from "react-icons/fa6"
 import Link from "next/link"
+import { Checkbox } from "../ui/checkbox"
 
 export const LoginSchema = z.object({
-	email: z.string().email({ message: "Invalid email address" }),
+	email: z.email({ message: "Invalid email address" }),
 	password: z
 		.string()
 		.min(6, { message: "Password must be at least 6 characters long" }),
+	rememberMe: z.boolean(),
 })
 
 function FormComponent() {
 	const { setUser } = useZustand()
 	const [viewPassword, setViewPassword] = React.useState(false)
+	const [checked, setChecked] = React.useState(false)
 	const router = useRouter()
 	const [pending, startTransition] = useTransition()
 
@@ -41,6 +44,7 @@ function FormComponent() {
 		defaultValues: {
 			email: "",
 			password: "",
+			rememberMe: false,
 		},
 	})
 
@@ -85,6 +89,7 @@ function FormComponent() {
 				{
 					email: data.email,
 					password: data.password,
+					rememberMe: checked,
 					callbackURL: `${config.BASE_URL}/dashboard`,
 				},
 				{
@@ -183,7 +188,25 @@ function FormComponent() {
 					)}
 				/>
 
-				<div className="flex flex-col items-center w-full lg:col-span-2 gap-4">
+				<FormField
+					control={form.control}
+					name="rememberMe"
+					// eslint-disable-next-line @typescript-eslint/no-unused-vars
+					render={({ field }) => (
+						<FormItem className="flex items-center gap-4 lg:col-span-2 mx-auto">
+							<FormControl className="relative">
+								<Checkbox
+									defaultChecked={checked}
+									onClick={() => setChecked(!checked)}
+								/>
+							</FormControl>
+							<FormLabel>Remember Me?</FormLabel>
+							<FormMessage />
+						</FormItem>
+					)}
+				/>
+
+				<div className="flex flex-col items-center w-full lg:col-span-2 gap-4 pt-8">
 					<Link
 						href="/auth/forgot-password"
 						className="font-medium text-sm cursor-pointer text-white underline"
@@ -195,7 +218,7 @@ function FormComponent() {
 						type="submit"
 						className="default-button mx-auto max-w-[260px] w-full"
 					>
-						Sign In
+						{pending ? "Submitting" : "Sign In"}
 					</button>
 					<button
 						onClick={() => router.push("/auth/register")}
