@@ -1,7 +1,6 @@
 import config from "@/config"
 import {
 	Body,
-	Button,
 	Container,
 	Head,
 	Heading,
@@ -10,7 +9,6 @@ import {
 	Preview,
 	Text,
 	Tailwind,
-	Section,
 } from "@react-email/components"
 
 interface BetterAuthOTPProps {
@@ -19,7 +17,7 @@ interface BetterAuthOTPProps {
 }
 
 export const OTPEmail = ({ username, otp }: BetterAuthOTPProps) => {
-	const previewText = `Your OTP for Empower Bonds`
+	const previewText = `Your OTP for ${config.TITLE}`
 	return (
 		<Html>
 			<Head />
@@ -41,20 +39,12 @@ export const OTPEmail = ({ username, otp }: BetterAuthOTPProps) => {
 							request this, please contact our support team
 							immediately.
 						</Text>
-						<Section className="text-center mt-[32px] mb-[32px]">
-							<Button
-								className="bg-[#000000] rounded-xl text-white text-[12px] font-semibold no-underline text-center px-5 py-3"
-								href={`mailto:?subject=Your OTP for Empower Bonds&body=Your OTP is ${otp}`}
-							>
-								Copy OTP
-							</Button>
-						</Section>
 						<Text className="text-black text-[14px] leading-[24px]">
 							Your OTP is: <strong>{otp}</strong>
 						</Text>
 						<Text className="text-black text-[14px] leading-[24px]">
 							Please enter this code in the verification field on
-							the Empower Bonds website. Do not share this OTP
+							the {config.TITLE} website. Do not share this OTP
 							with anyone.
 						</Text>
 						<Hr className="border border-solid border-[#eaeaea] my-[26px] mx-0 w-full" />

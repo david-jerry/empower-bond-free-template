@@ -4,6 +4,7 @@ import { motion, useInView } from "framer-motion"
 import SectionIntro from "../commons/SectionIntro"
 import { AnimateInFromBottomVariants } from "@/lib/variants"
 import Image from "next/image"
+import config from "@/config"
 
 // Define value data structure
 interface Benefit {
@@ -118,7 +119,7 @@ export default function BenefitsSection() {
 						<span className="text-white">Our</span> Benefits
 					</>
 				}
-				description="At Empower Bond, we value our employees and are dedicated to their well-being and success. We offer a comprehensive range of benefits designed to support their personal and professional growth."
+				description={`At ${config.TITLE}, we value our employees and are dedicated to their well-being and success. We offer a comprehensive range of benefits designed to support their personal and professional growth.`}
 			/>
 
 			<BenefitCard isInView={isInView} />
