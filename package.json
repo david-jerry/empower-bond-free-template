@@ -46,7 +46,7 @@
     "embla-carousel-react": "^8.6.0",
     "framer-motion": "^12.23.15",
     "ioredis": "^5.7.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lucide-react": "^0.544.0",
     "motion": "^12.23.9",
     "next": "15.5.3",
